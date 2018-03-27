@@ -5,6 +5,8 @@ Some key skills for doing so is to make a copy within your account by forking a 
 This works both ways, so we will look at also reviewing pull requests, and finally accepting other's changes into our repository.
 Finally we will syncrhonize changes from our upstream repository back to our individual fork or copy of the repository. 
 
+
+
 2.- https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on our personal space on GitHub. 
     2.1 we click in our profile or user name that takes us to the news feeds page  and will show us our repositories
     2.2 we now search for the repository we would like to contribute  https://github.com/oscarlagatta/order-mgmt 

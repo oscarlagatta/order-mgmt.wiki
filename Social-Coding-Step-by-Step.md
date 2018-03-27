@@ -1,16 +1,19 @@
 # Social coding
 
-1.- One of the key aspects of putting code onto github is to share it with others or to join other projects and then contribute back changes to their repository. 
-Some key skills for doing so is to make a copy within your account by forking a repository and then after making some changes you will want to contribute back those changes using the pull request process. 
+One of the key aspects of putting code onto GitHub is to share it with others or to join other projects and then contribute back changes to their repository. 
+Some key skills for doing so is to make a copy within your account by forking a repository and then after making some changes you will want to contribute back those changes using the **pull request** process. 
 This works both ways, so we will look at also reviewing pull requests, and finally accepting other's changes into our repository.
-Finally we will syncrhonize changes from our upstream repository back to our individual fork or copy of the repository. 
+
+Finally we will synchronise changes from our upstream repository back to our individual fork or copy of the repository. 
 
 
 
-2.- https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on our personal space on GitHub. 
-    2.1 we click in our profile or user name that takes us to the news feeds page  and will show us our repositories
-    2.2 we now search for the repository we would like to contribute  https://github.com/oscarlagatta/order-mgmt 
-    2.3 as now we are not associated nor part of this repository, but since this is a public repository; we can fork this repository and make contributions and later on submit pull resquests, to potentially have those contributions accepted into this repository.
+1. https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on our personal space on GitHub. 
+* We click in our profile or user name that takes us to the news feeds page  and will show us our repositories
+* We now search for the repository we would like to contribute  **https://github.com/oscarlagatta/order-mgmt** 
+* As now we are not associated nor part of this repository, but since this is a public repository; we can fork this repository and make contributions and later on submit pull requests, to potentially have those contributions accepted into this repository.
+
+
     2.4 let's start off by making a copy of this repository https://github.com/oscarlagatta/order-mgmt  to our personal space by using the forking mechanism.
     2.5 over the top right hand side we click the FORK button that will make a copy of this repository into your personal space. 
     2.6 We now land in our space and we have the repository forked, by having our user name at the top and then you should have /order-mgmt, which is the repository https://github.com/oscarlagatta/order-mgmt  and immediately underneath that you should have a text that says FORKED FROM oscarlagatta/order-mgmt and if we click on that link will takes us back to the repository from which we forked.

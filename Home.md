@@ -1,1 +1,1 @@
-Welcome to the order-mgmt wiki!
+Welcome to the Order Management wiki!

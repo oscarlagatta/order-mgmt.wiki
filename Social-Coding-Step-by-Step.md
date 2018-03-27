@@ -6,21 +6,22 @@ This works both ways, so we will look at also reviewing pull requests, and final
 
 Finally we will synchronise changes from our upstream repository back to our individual fork or copy of the repository. 
 
-
-
-1. https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on our personal space on GitHub. 
+* https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on our personal space on GitHub. 
 * We click in our profile or user name that takes us to the news feeds page  and will show us our repositories
 * We now search for the repository we would like to contribute  **https://github.com/oscarlagatta/order-mgmt** 
 * As now we are not associated nor part of this repository, but since this is a public repository; we can fork this repository and make contributions and later on submit pull requests, to potentially have those contributions accepted into this repository.
 
+***
 
-    2.4 let's start off by making a copy of this repository https://github.com/oscarlagatta/order-mgmt  to our personal space by using the forking mechanism.
-    2.5 over the top right hand side we click the FORK button that will make a copy of this repository into your personal space. 
-    2.6 We now land in our space and we have the repository forked, by having our user name at the top and then you should have /order-mgmt, which is the repository https://github.com/oscarlagatta/order-mgmt  and immediately underneath that you should have a text that says FORKED FROM oscarlagatta/order-mgmt and if we click on that link will takes us back to the repository from which we forked.
-    VERY IMPORTANT: FROM THIS POINT FORWARD WE REFER TO THIS REPOSITORY oscarlagatta/order-mgmt AS OUR UPSTREAM REPOSITORY OR OUR PARENT REPOSITORY. Since this is where we fork from.
-    2.7 Creating a BRANCH on the FORK 
-        2.7.1 We are going to clone our newly forked repository to our local system and then create a feature branch make some changes that will then set us up for a pull request later on. 
-        2.7.2 we should be on our local user pace, in our account in GitHub.
+* Let's start off by making a copy of this repository **https://github.com/oscarlagatta/order-mgmt** to our personal space by using the forking mechanism.
+* Over the top right hand side we click the **FORK **button that will make a copy of this repository into your personal space.
+* We now land in our space and we have the repository forked, by having our user name at the top followed by /order-mgmt, which is the repository **https://github.com/oscarlagatta/order-mgmt**  and immediately underneath that you should have a text that says **FORKED FROM oscarlagatta/order-mgmt** and if we click on that link will takes you back to the repository from which you forked.
+
+_**VERY IMPORTANT: FROM THIS POINT FORWARD WE REFER TO THIS REPOSITORY oscarlagatta/order-mgmt AS OUR UPSTREAM REPOSITORY OR OUR PARENT REPOSITORY. Since this is where we fork from.**_
+
+Creating a BRANCH on the FORK 
+> We are going to clone our newly forked repository to our local system and then create a feature branch make some changes that will then set us up for a pull request later on. 
+> we should be on our local user pace, in our account in GitHub.
         2.7.3 we scroll in the page to find the clone options, and we click on the 'COPY TO CLIPBOARD' button. That will copy the url to our clipboard, so now we can go to our terminal and make sure you are in your projects folder 
         2.7.4 git clone <clipboard-copied> (PRESS ENTER)
         2.7.5 now you should have a folder called order-mgmt under your projects folder 

@@ -3,14 +3,17 @@
 One of the key aspects of putting code onto GitHub is to share it with others or to join other projects and then contribute back changes to their repository. 
 Some key skills for doing so is to make a copy within your GitHub account by forking a repository and then after making some changes you will want to contribute back those changes using the **pull request** process.
  
-This works both ways, so we will look at also reviewing pull requests, and finally accepting other's changes into our order-mgmt repository.
+This works both ways, so we will look at also reviewing pull requests, and finally accepting other's changes into our **order-mgmt** repository.
 
-**Finally we will synchronise changes from our upstream repository back to our individual fork or copy of the repository.** 
+Finally we will synchronize changes from our upstream repository back to our individual fork or copy of the repository.
 
-* https://github.com/oscarlagatta/order-mgmt, this  is the repository we are going to fork and make available on your own personal space on GitHub. 
-* We click in our profile or user name that takes us to the news feeds page and will show us our repositories
-* We now search for the repository we would like to contribute  **https://github.com/oscarlagatta/order-mgmt** 
-* As now we are not associated to any part of this repository, but since this is a public repository; we can fork this repository and make contributions and later on submit pull requests, to potentially have those contributions accepted into this repository.
+This  is the repository we are going to fork  https://github.com/oscarlagatta/order-mgmt, and make it available on your own personal space on GitHub.
+
+If we click in our profile or user name that takes us to the news feeds page and will show us our repositories.
+
+In GitHub search we can look for the repository you would like to contribute in our case, of course :), **https://github.com/oscarlagatta/order-mgmt** 
+
+As we are still not associated to any part of this repository (**https://github.com/oscarlagatta/order-mgmt**), but since this is a public repository; we can fork the repository and make contributions; also later on we cam submit pull requests, to potentially have those contributions accepted into this **https://github.com/oscarlagatta/order-mgmt** repository.
 
 ***
 

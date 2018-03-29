@@ -17,9 +17,11 @@ As we are still not associated to any part of this repository (**https://github.
 
 ***
 
-* Let's start off by making a copy of this repository **https://github.com/oscarlagatta/order-mgmt** to your personal space by using the forking mechanism.
+Let's start off by making a copy of this repository **https://github.com/oscarlagatta/order-mgmt** to your personal space by using the forking mechanism.
 * Over the top right hand side we click the **FORK **button that will make a copy of this repository into your personal space.
-* You now land in your space and you'll have the repository forked by having your user name at the top followed by **user-name/order-mgmt**, which is the repository **https://github.com/oscarlagatta/order-mgmt**  and immediately underneath that; you should have a text that says **FORKED FROM oscarlagatta/order-mgmt** and if you click on that link it will take you back to the repository from which you forked.
+
+* You now land in your space and you'll have the repository forked by having your user name at the top followed by **user-name/order-mgmt**, which is the repository **https://github.com/oscarlagatta/order-mgmt**  and immediately underneath that; you should have a text that says **FORKED FROM oscarlagatta/order-mgmt**. 
+* If you click on that link it will take you back to the repository from which you forked **https://github.com/oscarlagatta/order-mgmt**.
 
 _**VERY IMPORTANT: FROM THIS POINT FORWARD WE REFER TO THIS REPOSITORY oscarlagatta/order-mgmt AS OUR UPSTREAM REPOSITORY OR OUR PARENT REPOSITORY. Since this is where we fork from.**_
 

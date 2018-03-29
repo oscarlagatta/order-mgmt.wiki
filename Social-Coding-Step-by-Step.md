@@ -25,10 +25,12 @@ Let's start off by making a copy of this repository **https://github.com/oscarla
 
 _**VERY IMPORTANT: FROM THIS POINT FORWARD WE REFER TO THIS REPOSITORY oscarlagatta/order-mgmt AS OUR UPSTREAM REPOSITORY OR OUR PARENT REPOSITORY. Since this is where we fork from.**_
 
-**Creating a BRANCH on the FORK **
-* We are going to clone our newly forked repository to our local system and then create a feature branch make some changes that will then set us up for a pull request later on. 
-* We should be on our local user pace, in our account in GitHub.
-* We scroll in the page to find the clone options, and we click on the '**COPY TO CLIPBOARD**' button. That will copy the **url **to our clipboard, so now we can go to our terminal; make sure you are in your projects folder 
+***
+
+Creating a BRANCH on the FORK
+We are going to clone our newly forked repository to our local system and then create a feature branch; make some changes that will then set us up for a pull request later on. 
+
+We should be on our local user pace, in our account in GitHub and if we scroll in the page to find the clone options, and we click on the '**COPY TO CLIPBOARD**' button will copy the **url** to our clipboard, so now we can go to our terminal; make sure you are in your projects folder 
 * git clone <clipboard-copied> (PRESS ENTER)
 * now you should have a folder called order-mgmt under your projects folder 
 * cd order-mgmt 

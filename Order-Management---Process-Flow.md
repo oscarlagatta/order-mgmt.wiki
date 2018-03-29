@@ -1,6 +1,6 @@
 # Order Management - Process Flow
 ## Inputs
-### Partners, Forms of payments, Currencies...
+### Partners (Third Parties/Customers?), Forms of payments, Currencies...
 ### Quote (Sales or purchase, so we have two types of processes)
 It's an "attepmt to" (Buy or sell) document
 Quote =>(follows) Order

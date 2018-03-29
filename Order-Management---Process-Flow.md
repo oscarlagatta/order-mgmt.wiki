@@ -1,19 +1,20 @@
 # Order Management - Process Flow
 ## Inputs
 ### Partners, Forms of payments, Currencies...
-### Quote (Sales or purchase, so we have two types of process)
+### Quote (Sales or purchase, so we have two types of processes)
 It's an "attepmt to" (Buy or sell) document
-Quote => Order
-### Order (Sales or purchase, so we have two types of process)
-Require the partner approval (Verbal or written)
-Order => Proforma Invoice. When the prepayment is required
-Proforma Invoice=>Payment or collection
-Order => Delivery or Entry. When the Partner has credit. Also Warehouse movements (Reserve movement)
-Delivery or Entry =>Invoice and 
-Invoice=>Payment or collection (If not prepaid)
+Quote =>(follows) Order
+### Order (Sales or purchase, so we have two types of processes)
+Require the **partner??** approval (Verbal or written)
+Order =>(follows) Proforma Invoice. When the prepayment is required
+Proforma Invoice =>(follows) Payment or collection
+Order =>(follows) Delivery or Entry. 
+When the **Partner??** has credit. Also Warehouse movements (Reserve movement)
+Delivery or Entry =>(follows) Invoice and 
+Invoice=>(follows) Payment or collection (If not prepaid)
 ### Return (Sales or purchase, so we have two types of process)
 Return => Delivery or Entry
-Delivery or Entry => Credit Note
+Delivery or Entry =>(follows) Credit Note
 ## Outputs
 ### Printings
 * PDF of each type of documents

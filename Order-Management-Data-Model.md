@@ -13,7 +13,7 @@
 * * * Departments
 * * * * Employees
 * Periods. To avoid add documents out of dates
-* Partner (Customer/Supplier). Including Payment Forms, Payment Methods
+* Stakeholder (Customer/Supplier). Including Payment Forms, Payment Methods
 * * Addresses Commercial, Delivery, Invoicing, Collecting
 * * Contact details
 * * Bank Details

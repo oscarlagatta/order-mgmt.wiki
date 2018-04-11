@@ -3,7 +3,9 @@
 So we call the three principles of Redux;
 
 **- Single Source of truth**
+
 **- State is readonly**
+
 **- pure functions update the State**
 
 _Single source of truth;_ the idea behind this is that we have one state tree inside our store. We don't have multiple areas where State is actually located; for instance you may have created some kind of service that also access some kind of data layer which holds some kind of application state and we end up injecting the service across multiple components to access the same state. 

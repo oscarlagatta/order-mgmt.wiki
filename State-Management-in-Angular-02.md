@@ -6,7 +6,7 @@ So we call the three principles of Redux;
 
 **- State is readonly**
 
-**- pure functions update the State**
+**- Pure functions update the State**
 
 _Single source of truth;_ the idea behind this is that we have one state tree inside our store. We don't have multiple areas where State is actually located; for instance you may have created some kind of service that also access some kind of data layer which holds some kind of application state and we end up injecting the service across multiple components to access the same state. 
 The idea behind of using the store is the state for the entire application can live in a single place; the benefit of using the Store or single source of truth is that is PREDICTABLE, a predictable state container and is easy to maintain. And the way that NGRX/Store is written is using TypeScript which makes the way we can use and maintain the Store much easier than having different types of state distributed accross multiple MODULES and potentially multiple services.

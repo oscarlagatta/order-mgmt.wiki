@@ -3,6 +3,7 @@
 
 **Getting Started**
 * [ng Components Fundamentals](https://github.com/oscarlagatta/order-mgmt/wiki/Angular-Component-Fundamentals)
+* [Social Coding](https://github.com/oscarlagatta/order-mgmt/wiki/Social-Coding-Step-by-Step)
 
 **Orders General Info**
 * [Process Flow Draft](https://github.com/oscarlagatta/order-mgmt/wiki/Order-Management---Process-Flow)

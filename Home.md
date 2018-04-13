@@ -15,20 +15,3 @@ What do they actually mean.
     
 * Accept data via Inputs 
 * Emit data changes via event outputs
-
-
-FOR MONDAY 1 APRIL
-------------------
-* Container and Presentational Components
-* JAVASCRIPT COURSE FINISHED
-* GIT DOCUMENTATION READ FINISHED AND IF POSSIBLE LEARNT ???? :-)
-* COLLABORATE WITH THE DOCUMENTATION AND PROJECT 
-* **WE WILL START DOING THE FOLLOWING**
-* PROPERTY BINDING
-* EVENT BINDING
-* TWO WAY DATA BINDING (banana in the box)
-* TEMPLATE REF
-* ngIf
-* ngFor
-* ngClass
-* ngStyle

@@ -15,7 +15,9 @@ We have the state tree; we have the reducers and the only way to update the stat
 But let's hava a look in plain JavaScript what this state tree might look like. As a real basic example 
 
 const state = {
+
   todos: []
+
 };
 
 We can do const state equal to a new object which has a new property called "todos" which is just an empty array, this is an easy example because is just one property which holds an array. 
@@ -38,11 +40,16 @@ The idea is that we dispatch an action and this action is handled by the Store a
 This is what an Action may look like:
 
 `const action = {`
+
     `type: 'ADD_TODO',`
+
     `payload: {`
+
       `label: 'contribute with the Order project',`
       `complete: false`
+
     `}`
+
 `}`
 
 We have const action equal to a new Object, we have a type that says ADD_TODO; and it's describing what is about to happen in our application; we want to add a TODO.

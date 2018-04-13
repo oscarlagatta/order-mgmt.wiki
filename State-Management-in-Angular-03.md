@@ -99,3 +99,6 @@ This time we have now a label and a complete with the new todo we just added to 
 
 What is the STORE
 
+The Store is a state container, in Angular our components interact with the Store; they can inject the Store; subscribe to pieces of the State for example we might have a TODO LIST component and we are only interested in the array of TODOS. Whereas in our data structure we might have 10 of hundreds of other properties nested somewhere in our data structure; a component can then dispatch an action to the Store; for instance we might have an ADD_TODO form and when we get our result back from our Form we can say that we want to dispatch this particular action and here is the new TODO. 
+And the process we walked through is exactly what happened the Store then passes the "previous" State and the Action into the Reducer; invokes the function. The Reducer composes the new state and the Store is updated as a result of that. 
+After the Store has been updated our components in some way subscribe to those slices of data or the whole state object if we want; so any time the Store is updated we are immediately notified when we are asking to be notified. 

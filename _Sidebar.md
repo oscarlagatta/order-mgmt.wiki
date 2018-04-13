@@ -1,6 +1,13 @@
 **Wiki** 
 * [Home](https://github.com/oscarlagatta/order-mgmt/wiki)
 
+**Getting Started**
+* [ng Components Fundamentals](https://github.com/oscarlagatta/order-mgmt/wiki/Angular-Component-Fundamentals)
+
+**Orders General Info**
+* [Process Flow Draft](https://github.com/oscarlagatta/order-mgmt/wiki/Order-Management---Process-Flow)
+* [Data Model Draft](https://github.com/oscarlagatta/order-mgmt/wiki/Order-Management-Data-Model)
+
 **Getting Started with State Management**
  
 * [State Management 01](https://github.com/oscarlagatta/order-mgmt/wiki/State-Management-in-Angular-01)

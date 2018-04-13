@@ -37,13 +37,13 @@ The idea is that we dispatch an action and this action is handled by the Store a
 
 This is what an Action may look like:
 
-const action = {
-    type: 'ADD_TODO',
-    payload: {
-      label: 'contribute with the Order project',
-      complete: false
-    }
-}
+`const action = {`
+    `type: 'ADD_TODO',`
+    `payload: {`
+      `label: 'contribute with the Order project',`
+      `complete: false`
+    `}`
+`}`
 
 We have const action equal to a new Object, we have a type that says ADD_TODO; and it's describing what is about to happen in our application; we want to add a TODO.
 We've also attached the payload property and we have an object with a label and the complete property; and this is essentially a representation of the New TODO Object we want to add in our STATE Array. 
@@ -59,16 +59,16 @@ When we dispatch an action the STORE passes that action into our reducer; we are
 
 Here we've got an actual reducer:
 
-function reducer(state, action) {
-  switch(action.type) {
-    case 'ADD_TODO': {
-      const todo = action.payload;
-      const todos = { ...state.todos, todo};
-      return { todos };
-    }
-  }
-  return state;
-}
+`function reducer(state, action) {`
+  `switch(action.type) {`
+    `case 'ADD_TODO': {`
+      `const todo = action.payload;`
+      `const todos = { ...state.todos, todo};`
+      `return { todos };`
+    `}`
+  `}`
+  `return state;`
+`}`
 
 The Store invokes this reducer and says "here is the current state" and here is the action that you just dispatched; then we have the "switch" statement with few cases inside and we can respond to the action.type. So in this case 'ADD_TODO'; we want to create a new variable called "todo", and we bind that as a result of the action.payload; you can then start to build a picture of how we are passing data from the "action" through to the "reducer"; the action contains the type it contains the payload and we simply access its properties which are given to us by the actual reducer function; then we can compose a new state and return it. 
 We can see also that we've got const todos = {...state.todos, todo } "new array" which merges in the state (...state.todos) actually merges in all the current TODOS into this new array and we simply comma separated and add a new TODO at the end of the array. This in fact with the completel empty array merge nothing in and just have one TODO in our final "const todos".
@@ -81,11 +81,11 @@ This also applies to setup some initial state and will make sense as we read the
 
 This is basically the process and when it finilises we found ourselves with a NEW STATE OBJECT that looks little bit like this 
 
-const state = {
-  todos: [
-    { label: 'contribute with the Order project', complete: false}
-  ]
-};
+`const state = {`
+  `todos: [`
+    `{ label: 'contribute with the Order project', complete: false}`
+  `]`
+`};`
 
 This time we have now a label and a complete with the new todo we just added to our state.
 

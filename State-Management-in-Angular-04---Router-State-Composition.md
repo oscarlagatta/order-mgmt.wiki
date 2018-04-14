@@ -34,9 +34,21 @@ In summary the router-store package give us all of this for free. We just simply
     routerReducer: fromRouter.routerReducer,
 }`
 
+ActionReducerMap<State>, State because is the state of our application, and the State Interface and the constant reducers are matching up, they work in tandem and we are safety checking that when we are adding the ActionReducerMap<State> as a type. 
 
+10. Much like the other reducers we need to create a SELECTOR so we can ask for this particular piece of state, so this will allows us to add the following (export const getRouterState) to another selector inside our "documents" folder. We use the CreateFeatureSelector imported from '@ngrx/store'. We now can create our feature selector that we call this as a function, 'routerReducer'
 
+export const getRouterState = createFeatureSelector('routerReducer');
 
+11. We can add more TypeScript to the previous line, createFeatureSelector accepts a generic type that will be fromRouter.RouterReducerState which accepts another generic type of in our case RouterStateUrl. This is making sure we type things correctly. We don't have to add this but we are making sure that we can only tell the createFeatureSelector that it can access some of these properties on the 'routerReducer'.
+
+12. We jump now to the app.module.ts to register this reducer by adding an import under the store and effects imports, import { reducers } from './store'. 
+
+13. Once we imported the reducers we can go to the StoreModule.forRoot and add it to the reducers 
+
+StoreModule.forRoot( reducers ); 
+
+14. How now we take the router state, the router-store package give us the capability to do this but we need to supply a function which we call a CUSTOM SERIALIZER. 
 
 
 

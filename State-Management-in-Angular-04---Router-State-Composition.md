@@ -26,6 +26,17 @@ In summary the router-store package give us all of this for free. We just simply
 
     params: Params;
 }`
-8. The RouterReducerState accepts a generic type where we can use our router state, fromRouter.RouterReduerState<RouterStateUrl>, this is in fact typing saying the RouterReducer which is being given (fromRouter.routerReducer) is going to be conforming the interface RouterStateUrl. 
+
+8. The RouterReducerState accepts a generic type where we can use our router state, fromRouter.RouterReduerState<RouterStateUrl>, this is in fact typing saying the RouterReducer which is being given (fromRouter.routerReducer) is going to be conforming the interface RouterStateUrl, meaning we are only going to supply the (url, queryParams, and params).
+9. We need also to type the reducers (type = establish what data type are explicitly), and these are ActionReducerMap, so we need to import { ActionReducerMap } from '@ngrx/store' so the reducers constant will be as follows now
+
+`export const reducers: ActionReducerMap<State> = {
+    routerReducer: fromRouter.routerReducer,
+}`
+
+
+
+
+
 
 

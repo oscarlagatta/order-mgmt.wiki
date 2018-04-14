@@ -15,3 +15,4 @@
 * [State Management 02](https://github.com/oscarlagatta/order-mgmt/wiki/State-Management-in-Angular-02)
 * [State Management 03](https://github.com/oscarlagatta/order-mgmt/wiki/State-Management-in-Angular-03)
 * [State Management Router](https://github.com/oscarlagatta/order-mgmt/wiki/State-Management-in-Angular-04---Router-State-Composition)
+* [State Management Custom Router Serializer](https://github.com/oscarlagatta/order-mgmt/wiki/State-Management-in-Angular-05---Custom-Router-State-Serializer)

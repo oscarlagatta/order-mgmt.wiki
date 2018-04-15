@@ -48,7 +48,7 @@ One of the benefits of this is, if we turn on change detection strategy onPush; 
 
 ![](https://github.com/oscarlagatta/order-mgmt/blob/master/src/assets/img/ngrx-solving/state-management-store-01.png)
 
-Redux Workflow & Effects
+> Redux Workflow & Effects
 
 ![](https://github.com/oscarlagatta/order-mgmt/blob/master/src/assets/img/ngrx-solving/state-management-effects-01.png)
 

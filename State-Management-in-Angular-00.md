@@ -23,7 +23,7 @@ Then it comes the third pattern, sharing STATE through a service, so instead we 
 
 ![](https://github.com/oscarlagatta/order-mgmt/blob/master/src/assets/img/ngrx-solving/state-management-pattern-03.png)
 
-**But this is good for small apps where we don't have much state to manage, this actually best practice and works!!**
+**But this is good for small apps where we don't have much state to manage, this actually is best practice and works!!**
 
 Then things start to grow and we have another component.
 

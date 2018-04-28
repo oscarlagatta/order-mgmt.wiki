@@ -1,6 +1,6 @@
 The key building blocks of Angular.
 
-1. The Planning of the Architecture like reorganising your folders, we have a method when tracking when data has been changed who's changed it and how's been changed and for small projects we can get away with this, but for large ones takes a little more planning, even if you are extremely agile there's still some planning we can do.
+1. The Planning of the Architecture: we start by reorganising folders, tracking when data has been changed and who's changed it and how's been changed. For small projects we can get away with this, but for large ones takes a little more planning, even if you are extremely agile there's still some planning we have to do.
 2. Organising Features and Modules, as we plan our application even if we don't know all the features upfront that we follow some guidance from the angular style guide
 3. Structuring components, and this is all about when it comes to loading our components through a route for example; if it's just one component it's pretty straight forward but a lot of times you may have a container component that needs to communicate with children components or in this case we call it presentational components.  It's pretty easy outside of the box but it gets tricky the more nested the components gets.
 4. Components communication, how we can talk when we are three levels deeper in the hierarchy and we need to talk all the way up to the NAVBAR, how would you do that? because this can be very tricky unless you know few techniques. 

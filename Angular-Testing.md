@@ -20,7 +20,34 @@ So people say if I can't click the button I'll go and fix it why would I write a
 
 ### Testing Tools
 
-Unit Test:
+### Unit Test:
 * Karma; comes from Google and basically runs your test.
 * Jasmine; which is the testing framework. So Jasmine is the syntax we use to write our tests but there are also a bunch of helpers for spying and faking, etc...
-* Angular, there's a log of Angular testing helpers like async and fakeAsync and others...
+* Angular, there's a lot of Angular testing helpers like async and fakeAsync and others...
+
+One of the choices and I struggle with this a little bit myself is that there's another testing tool. So these testing tools come out of the box with the Angular CLI, and it's what almost most of the teams I see are using, but if you are on the other side of the fence and you're doing React, then there's another testing tool from **Facebook** called **Jest**.
+
+* Jest is a little bit more faster and something called snapshot tests where we can take a snapshot of the HTML and just assert against that. e.g. we do the test SETUP and execute the test, we expect the HTML to look as what is expected (like pixel by pixel in the HTML), and that's what we get, and if it changes the the test fails.
+
+### End to End test:
+* Protractor; is an angular tool that sits on top of Selenium web driver, very similar to Selenium expect that Protractor allows us to get some hooks into Angular where we can wait for Angular to be ready or select an element via a directive, an Angular Directive, navigate with Angular and so forth, etc.. 
+* Jasmine, Protractor uses Jasmine as the syntax and the language that we write so it feels comfortable across the two types of tests.
+
+The ANGULAR CLI is also a testing tool in my mind because one of the hard bit of testing is setting up all of our frameworks to pick up all our test files because we actually need to build the Angular application and the pass it off to Karma and run and pick up all our test and run them. 
+All of this is done out of the box when we use the angular CLI and runs our test with no much work so great for learning and saves us a lot of time.
+
+* Wallaby and there's another called Quokka. Wallaby is paid but if we are writing tests more frequently than every month or the team's is doing a lot of testing (gives live feedback right inside of the IDE, rather than being in the console we can console.log in the screen and it superimposes it over the screen). DO WE NEED IT, well now probably no, it's perfectly fine to run Karma and Jasmine just straight into the terminal of our machines. Having said that Wallaby won't run in continuous integration is just for the developer to write the tests.
+
+## Types of tests in Angular
+
+* Isolated tests, no HTML template where we are testing a component class or a service's class with no HTML; we've got methods and properties and we want to test those.
+* Shallow tests, HTML template but no child components; which means testing the HTML template and the component because they live together each component and template are married but we are not testing the child components that are inside the component. AND WE MOSTLY WANT TESTS LIKE THIS because we don't want to cross across concerns we want to test this one component.
+* Integrated tests, multiple components we could potentially pass our test the whole Angular app and say test against it, but we tend to write lots of small unit tests, and when we get to that point we write an END TO END test.
+
+ 
+
+
+
+
+
+

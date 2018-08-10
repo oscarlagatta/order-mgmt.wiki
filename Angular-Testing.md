@@ -1,9 +1,24 @@
-Angular Testing
+# Angular Testing
 
 * Why and what you could test
-Angular testing tools
-How to write unit tests
-Mocking Angular dependencies
+* Angular testing tools
+* How to write unit tests
+* Mocking Angular dependencies
+* How to configure TestBed
+* Async and FakeAsync Angular helpers
+* Writing End to End Tests
+
+* Why and what you could test
+In reality I believe that probably be less a third of the teams that I get to work which actually are writing tests. But the truth is I've seen more people testing the backend for sure because I think they go, well, it's my business logic and I need to add Payment X and Y together. 
+So people say if I can't click the button I'll go and fix it why would I write a test for that? but if we have a change to work in a code base that has a front end where we can have a lot of front-end tests we get a chance to make a decision for ourselves as well because is arbitrary until then. But there's a few main reasons that people like to test. I guess the first one
+
+* that it guards against regression, e.g. we've written our code, then now we need to extend the code add a new feature, and what do you do with all the other stuff that it interacted with? DO YOU GO AND MANUALLY TEST ALL THAT AGAIN ? CROSS YOUR FINGERS ? So being able to know that our code base is being run every time we change something it can help with that regression a lot.
+
+
+
+
+
+
 
 
 

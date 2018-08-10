@@ -14,6 +14,7 @@ So people say if I can't click the button I'll go and fix it why would I write a
 
 * It guards against regression, e.g. we've written our code, then now we need to extend the code add a new feature, and what do you do with all the other stuff that it interacted with? DO YOU GO AND MANUALLY TEST ALL THAT AGAIN ? CROSS YOUR FINGERS ? So being able to know that our code base is being run every time we change something it can help with that regression a lot.
 * Document Intent, writing tests that it documents our intent; if you can open an Angular component that describes part of a page and some of the UI and we can read the tests and we go OKAY "these are the things is meant to do", it's like documentation. There are then tests that this page should be able to do, to load a list of users and should be able to submit a form, and the form should not be valid in a certain state, and so forth...
+* Reveals mistakes in design and implementation, testing bad code is harder than testing good code. So it shines a harsh light on the way we're writing code and encourages us to write much more testable code, which ends up being more loosely coupled and much better design. 
 
 
 
